@@ -1,0 +1,27 @@
+{
+  "format_version": 2,
+  "header": {
+    "description": "By LaraKnife",
+    "name": "§c§cUltraCraft RP",
+    "uuid": "80b47bda-31fe-4711-bdc0-ee72f3e8f7ad",
+    "version": [2, 0, 0],
+    "min_engine_version": [1, 21, 0],
+    "authors": ["LaraKnife"]
+  },
+  "metadata": {
+    "product_type": "addon"
+  },
+  "dependencies": [
+    {
+      "uuid": "4159aee6-8f62-474b-b765-5a6cd2b14b80",
+      "version": [2, 0, 0]
+    }
+  ],
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "3b6d0dc6-ca98-47ba-9ede-5b23cfbde539",
+      "version": [2, 0, 0]
+    }
+  ]
+}

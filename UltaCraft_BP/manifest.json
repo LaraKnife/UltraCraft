@@ -1,0 +1,43 @@
+{
+  "format_version": 2,
+  "header": {
+    "description": "By LaraKnife",
+    "name": "§c§cUltraCraft_BP",
+    "uuid": "4159aee6-8f62-474b-b765-5a6cd2b14b80",
+    "version": [2, 0, 0],
+    "min_engine_version": [1, 21, 0],
+    "authors": ["LaraKnife"]
+  },
+  "modules": [
+    {
+      "description": "UltraCraft BP",
+      "type": "script",
+      "language": "javascript",
+      "uuid": "0a70093d-6582-408f-af63-ea8f0e612d12",
+      "entry": "scripts/main.js",
+      "version": [2, 0, 0]
+    },
+    {
+      "type": "data",
+      "uuid": "c3c5c64c-782a-4fe7-8137-9031be79a2e7",
+      "version": [2, 0, 0]
+    }
+  ],
+  "metadata": {
+    "product_type": "addon"
+  },
+  "dependencies": [
+    {
+      "uuid": "80b47bda-31fe-4711-bdc0-ee72f3e8f7ad",
+      "version": [2, 0, 0]
+    },
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.1.0"
+    },
+    {
+      "module_name": "@minecraft/server-ui",
+      "version": "2.1.0"
+    }
+  ]
+}
