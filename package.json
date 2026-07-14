@@ -1,0 +1,28 @@
+{
+  "name": "ultracraft",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LaraKnife/UltraCraft.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/LaraKnife/UltraCraft/issues"
+  },
+  "homepage": "https://github.com/LaraKnife/UltraCraft#readme",
+  "dependencies": {
+    "@minecraft/server": "^2.8.0",
+    "@minecraft/server-ui": "^2.1.0"
+  },
+  "devDependencies": {
+    "archiver": "^8.0.0"
+  }
+}
