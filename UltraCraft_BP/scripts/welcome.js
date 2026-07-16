@@ -29,7 +29,7 @@ export function handleWelcomeMessage(eventData) {
         }
 
         if (!hasItem) {
-          inventory.addItem(new ItemStack("ultracrafts:menu", 1));
+          inventory.addItem(new ItemStack("ultracraft:menu", 1));
           player.sendMessage(
             "§a[UltraCraft] Se ha añadido el ítem de menú a tu inventario.",
           );
